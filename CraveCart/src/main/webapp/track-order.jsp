@@ -7,7 +7,8 @@
 <head>
 <meta charset="UTF-8">
 <title>Track Order | CraveCart</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <style>
 * {
     margin: 0;

@@ -6,7 +6,8 @@
 <head>
 <meta charset="UTF-8">
 <title>Join CraveCart</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <style>
 * {
     box-sizing: border-box;

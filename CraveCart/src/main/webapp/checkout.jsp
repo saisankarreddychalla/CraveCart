@@ -22,7 +22,8 @@
 <head>
 <meta charset="UTF-8">
 <title>CraveCart | Checkout</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <style>
 * {
     margin: 0;

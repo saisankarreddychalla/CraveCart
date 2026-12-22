@@ -20,7 +20,8 @@
 <head>
 <meta charset="UTF-8">
 <title>Manage Orders | CraveCart</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <style>
     body {
         margin: 0;

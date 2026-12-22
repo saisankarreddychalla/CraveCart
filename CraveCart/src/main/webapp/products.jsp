@@ -10,7 +10,8 @@
 <head>
 <meta charset="UTF-8">
 <title>Our Menu | CraveCart</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <link rel="stylesheet"
     href="${pageContext.request.contextPath}/assets/css/style.css">
 

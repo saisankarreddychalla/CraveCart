@@ -7,7 +7,8 @@
 <head>
 <meta charset="UTF-8">
 <title>Order Confirmed | CraveCart</title>
-
+<link rel="icon" type="image/png"
+      href="${pageContext.request.contextPath}/assets/images/favicon.png">
 <style>
 * {
     margin: 0;
@@ -165,6 +166,14 @@ a:hover {
            href="${pageContext.request.contextPath}/home">
             Continue Shopping
         </a>
+        <% if ("ADMIN".equals(session.getAttribute("userRole"))) { %>
+
+    <a class="home"
+       href="${pageContext.request.contextPath}/admin">
+        Admin Dashboard
+    </a>
+
+<% } %>
 
     </div>
 
